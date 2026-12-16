@@ -1,34 +1,51 @@
 # Hi, I'm Aarka 👋
 
-I am an M.Eng. Cyber Security graduate from the University of Limerick, focused on building a career in Security Operations and threat detection.
+**SOC Analyst | M.Eng Cyber Security (First Class) | Microsoft Sentinel | KQL | Detection Engineering**
 
-My practical work includes SIEM and log analysis, intrusion detection, network traffic analysis, system hardening, Zero Trust security and controlled security investigations across Windows and Linux environments.
+I'm a First Class M.Eng Cyber Security graduate from the University of Limerick, Ireland, building my career in Security Operations, threat detection and incident investigation.
 
-## 🔐 Current Focus
+My hands-on work focuses on investigating security events, developing SIEM detections, analysing endpoint and network telemetry, and documenting SOC investigations using Windows and Linux lab environments.
 
-- SOC alert triage and incident investigation
-- SIEM and log analysis
-- Network traffic analysis
-- Microsoft Sentinel and KQL
-- MITRE ATT&CK
-- Windows and Linux security monitoring
+## 🔐 Security Operations Focus
 
-## 🛠 Security Tools
+- SIEM monitoring and incident investigation
+- Microsoft Sentinel and Kusto Query Language (KQL)
+- Detection engineering and Windows Security Events
+- Identity security, phishing and account takeover investigations
+- MITRE ATT&CK mapping and false-positive analysis
+- Network intrusion detection and Zero Trust security
 
-Wazuh • Wireshark • Snort • Suricata • Nmap • Kali Linux • VMware
+## 🛠️ Technical Skills
 
-## 📂 Cybersecurity Projects
+**SIEM & Detection:** Microsoft Sentinel, Wazuh, KQL, Sysmon
 
-| Project | Focus |
+**Network Security:** Wireshark, Snort, Suricata, TCP/IP, DNS
+
+**Security Investigation:** Windows Event Logs, log correlation, alert triage, ServiceNow
+
+**Programming & Platforms:** Python, SQL, Azure, Ubuntu Linux, Windows, VMware
+
+## 📂 Featured Cybersecurity Projects
+
+| Project | Key Skills Demonstrated |
 |---|---|
-| Web Attack & SIEM Detection | Log correlation, attack investigation and defensive detection |
-| Zero Trust Security Model | Intrusion detection, least privilege and micro-segmentation |
-| WPA3 Network Auditor | Wireless downgrade and rogue access point detection |
-| Host Hardening & CVE Assessment | Vulnerability assessment and defensive hardening |
-| SOC Home Lab | Network monitoring, attack simulation and investigation — in progress |
+| [Microsoft Sentinel SOC Lab](https://github.com/aarkacsg/sentinel-soc-lab) | SIEM deployment, Windows log ingestion, KQL and incident investigation |
+| [CEO Account Takeover Investigation](https://github.com/aarkacsg/cloudora-ceo-account-takeover-investigation) | Identity compromise analysis, log correlation and incident response |
+| [Sentinel Detection Engineering](https://github.com/aarkacsg/sentinel-detection-rules) | Four KQL analytics rules, MITRE ATT&CK mapping and detection tuning |
+| [Web Attack & SIEM Detection](https://github.com/aarkacsg/web-attack-siem-detection) | Web security events, log analysis and intrusion detection |
+| [SOC Alert Triage](https://github.com/aarkacsg/soc-alert-triage) | Security alert classification, investigation and incident documentation |
+| [Zero Trust Security Model](https://github.com/aarkacsg/zero-trust-ids) | Intrusion detection, least privilege and micro-segmentation |
 
-I am currently expanding this portfolio through hands-on SOC investigations and security monitoring labs.
+## 🎓 Education
+
+**M.Eng. Cyber Security — First Class Honours**  
+University of Limerick, Ireland | QCA: 3.44/4.00
+
+**B.Eng. Computer Science and Engineering**  
+Government College of Engineering, Tirunelveli, India
 
 ## 🎯 Career Goal
 
-Seeking graduate and entry-level opportunities in Security Operations, Cybersecurity Analysis and Threat Detection in Ireland.
+Seeking graduate and entry-level **SOC Analyst, Security Analyst, Threat Detection and Information Security** opportunities in Ireland.
+
+📍 Ireland | [LinkedIn](https://www.linkedin.com/in/aarkacs/) | [GitHub](https://github.com/aarkacsg)
